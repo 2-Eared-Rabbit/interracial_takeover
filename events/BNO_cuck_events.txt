@@ -1375,4 +1375,32 @@ bno_cuck.0016 = {
 		add_prestige = 50
 		add_stress = 10
 	}
+#Your wife is cheating, challenge bull to duel?
+bno_cuck_2Ear.0001 = {
+	type = character_event
+	title = bno_cuck_2Ear.0001.title
+	desc = bno_cuck_2Ear.0001.desc
+	theme = martial
+	
+	override_background = {
+		reference = courtyard
+	}
+	left_portrait = {
+		character = root
+		animation = grief
+	}
+	right_portrait = {
+		character = scope:target1
+		animation = anger
+	}
+	#Challenge to duel
+	option = { 
+		name = bno_cuck_2Ear.0001.a
+	}
+	option = {
+	name = bno_cuck_2Ear.0001.b
+}
+
+}
+
 }
